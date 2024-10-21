@@ -1,1 +1,1 @@
-Welcome to the hk-toss wiki!
+README에 정리한 것 모아두기
