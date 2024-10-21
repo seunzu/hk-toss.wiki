@@ -12,3 +12,5 @@ eureka:
 // Application
 @EnableEurekaServer
 ```
+
+# Gateway
